@@ -1,1 +1,1 @@
-Welcome to the foreman wiki!
+* [Using Custom Signals]
