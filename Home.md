@@ -1,2 +1,3 @@
 ## Customizing Behavior
-* [[Using Custom Signals]]
+* [[Custom Signals]]
+* [[Environment-specific Behavior]]
