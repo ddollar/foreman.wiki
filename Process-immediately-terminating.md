@@ -1,0 +1,1 @@
+If one of your processes is immediately terminating, check to make sure that it is running in foreground mode. Many programs offer a foreground option as a command line argument. Processes that daemonize themselves appear to foreman to have terminated.
