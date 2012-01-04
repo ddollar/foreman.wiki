@@ -1,1 +1,1 @@
-* [Using Custom Signals]
+* [Using Custom Signals](using-custom-signals)
