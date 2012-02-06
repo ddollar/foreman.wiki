@@ -3,6 +3,9 @@ If you are not seeing any output from your program, there is a likely chance tha
 ### Ruby
 Add `$stdout.sync = true` to your code, as high as possible in the execution path.
 
+### Rails
+Add `STDOUT.sync = true` at the top of your 'environments/development.rb'
+
 ### Python
 Set `PYTHONUNBUFFERED=true` in the environment.
 
