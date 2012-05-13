@@ -7,6 +7,6 @@ Add `$stdout.sync = true` to your code, as high as possible in the execution pat
 Add `STDOUT.sync = true` at the top of your 'environments/development.rb'
 
 ### Python
-Set `PYTHONUNBUFFERED=true` in the environment.
+Set `PYTHONUNBUFFERED=True` in the environment.
 
     
