@@ -6,4 +6,9 @@ If you are not seeing any output from your program, there is a likely chance tha
 ### Python
 Set `PYTHONUNBUFFERED=true` in the environment.
 
-    
+## Why
+Ruby buffers stdout by default. It has an exception to this rule in the presence of a tty (interactive terminal).
+
+Earlier versions of foreman (< 0.29.0) faked being a tty to trick ruby into not buffering. This, however, had unintended consequences. For example, many programs choose to check whether an input terminal is a tty before asking for user input.
+
+Foreman no longer tells its child processes that they have an interactive terminal present. This more accurately represents what will happen in production under something like upstart or god as well. Because of this, you have to tell ruby not to buffer stdout if you want real-time output.
