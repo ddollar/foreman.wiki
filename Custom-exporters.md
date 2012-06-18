@@ -1,4 +1,6 @@
-# Creating custom exporters for Foreman
+***
+### This documentation is valid for versions `<= 0.45.0` of Foreman
+***
 
 ## Creating the exporter
 To start with you should subclass [`[Foreman::Export::Base]`](https://github.com/ddollar/foreman/tree/master/lib/foreman/export/base.rb) and your subclass should exist within the [`[Foreman::Export]`](https://github.com/ddollar/foreman/tree/master/lib/foreman/export) namespace.
