@@ -58,7 +58,7 @@ Foreman will attempt to require `foreman/export/my_runit_exporter` and will call
 
 ### Loading without bundler 
 
-If you wanted to use your exporter outside of a Bundler managed application you’ll need to create a wrapper around the Foreman export command that ensures your custom exporter is loaded.
+If you wanted to use your exporter outside of a Bundler managed application you’ll need to create a wrapper around the Foreman command that ensures your custom exporter is loaded.
 
 ```bash
 #!/usr/bin/env ruby
