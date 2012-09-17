@@ -52,7 +52,7 @@ There are also a few of private helper methods that will make your life easy:
 
 Foreman follows Rails-ish conventions (‘dasherizing', ‘underscoring' and ‘classifying’) when it comes to loading your custom exporters. So continuing our example from above we should invoke our custom exporter using a ‘dasherized’ version of the classname with something like...
 
-`be foreman export my-runit-exporter ~/etc/sv/ --app my-application`
+`bundle exec foreman export my-runit-exporter ~/etc/sv/ --app my-application`
 
 Foreman will attempt to require `foreman/export/my_runit_exporter` and will call you class as expected. 
 
