@@ -56,6 +56,22 @@ Foreman follows Rails-ish conventions (‘dasherizing', ‘underscoring' and ‘
 
 Foreman will attempt to require `foreman/export/my_runit_exporter` and will call you class as expected. 
 
-### More info
+### Loading without bundler 
+
+If you wanted to use your exporter outside of a Bundler managed application you’ll need to create a wrapper around the Foreman export command that ensures your custom exporter is loaded.
+
+```bash
+#!/usr/bin/env ruby
+require 'rubygems'
+
+require 'my-runit-exporter'
+require 'foreman/cli'
+
+Foreman::CLI.start
+```
+
+If you are bundling your exporter as a gem you should now be able to include it with `gem.executables` and use it as a system command (see [nature/foreman-export-nature](https://github.com/nature/foreman-export-nature/blob/master/bin/nature-foreman) for an example of this in the wild).
+
+## More info
 
 To view a full working exporter (as a gem) there is an example over at [nature/foreman-export-nature](https://github.com/nature/foreman-export-nature).
