@@ -54,7 +54,7 @@ Foreman follows Rails-ish conventions (‘dasherizing', ‘underscoring' and ‘
 
 `bundle exec foreman export my-runit-exporter ~/etc/sv/ --app my-application`
 
-Foreman will attempt to require `foreman/export/my_runit_exporter` and will call you class as expected. 
+Foreman will attempt to require `foreman/export/my_runit_exporter` and will call your class as expected. 
 
 ### Loading without bundler 
 
