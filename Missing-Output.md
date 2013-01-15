@@ -6,6 +6,8 @@ If you are not seeing any output from your program, there is a likely chance tha
 ### Python
 Set `PYTHONUNBUFFERED=true` in the environment.
 
+or run use python with -u option 
+
 ## Why
 Ruby buffers stdout by default. It has an exception to this rule in the presence of a tty (interactive terminal).
 
