@@ -4,10 +4,10 @@ If you are not seeing any output from your program, there is a likely chance tha
     $stdout.sync = true
 
 ### Python
-Set `PYTHONUNBUFFERED=true` in the environment.
+Set `PYTHONUNBUFFERED=true` in the environment, or
 
-or run use python with -u option 
-
+    python -u script.py
+   
 ## Why
 Ruby buffers stdout by default. It has an exception to this rule in the presence of a tty (interactive terminal).
 
