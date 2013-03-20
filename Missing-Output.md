@@ -4,7 +4,7 @@ If you are not seeing any output from your program, there is a likely chance tha
     $stdout.sync = true
 
 ### Python
-Set `PYTHONUNBUFFERED=true` in the environment, or
+Set `PYTHONUNBUFFERED=True` in the environment, or
 
     python -u script.py
    
