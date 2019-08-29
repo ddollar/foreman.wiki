@@ -6,6 +6,7 @@
 ### Protips
 * [[Per-Process Environment Variables]]
 * [[Exporting for production]]
+* [[Don't Bundle Foreman]]
 
 ### Troubleshooting
 * [[Missing Output]]
